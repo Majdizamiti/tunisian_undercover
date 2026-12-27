@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "packs": [
+    {
+      "id": "food",
+      "name": "الماكلة",
+      "mode": "simple",
+      "version": 1,
+      "file": "assets/packs/food.json"
+    },
+    {
+      "id": "household",
+      "name": "حوايج الدار",
+      "mode": "simple",
+      "version": 1,
+      "file": "assets/packs/household.json"
+    },
+    {
+      "id": "places",
+      "name": "البلايص",
+      "mode": "simple",
+      "version": 1,
+      "file": "assets/packs/places.json"
+    },
+    {
+      "id": "animals_nature",
+      "name": "الحيوانات والطبيعة",
+      "mode": "simple",
+      "version": 1,
+      "file": "assets/packs/animals_nature.json"
+    },
+    {
+      "id": "jobs",
+      "name": "الخدمات والمهن",
+      "mode": "simple",
+      "version": 1,
+      "file": "assets/packs/jobs.json"
+    },
+    {
+      "id": "school_work",
+      "name": "القراية والخدمة",
+      "mode": "simple",
+      "version": 1,
+      "file": "assets/packs/school_work.json"
+    },
+    {
+      "id": "culture",
+      "name": "الثقافة والتراث",
+      "mode": "simple",
+      "version": 1,
+      "file": "assets/packs/culture.json"
+    },
+    {
+      "id": "sports",
+      "name": "الرياضة",
+      "mode": "simple",
+      "version": 1,
+      "file": "assets/packs/sports.json"
+    },
+    {
+      "id": "nightlife",
+      "name": "السهريات والخروجات",
+      "mode": "adult",
+      "version": 1,
+      "file": "assets/packs/nightlife.json"
+    },
+    {
+      "id": "relationships",
+      "name": "العلاقات والارتباط",
+      "mode": "adult",
+      "version": 1,
+      "file": "assets/packs/relationships.json"
+    },
+    {
+      "id": "adult_dilemmas",
+      "name": "مواقف الكبار",
+      "mode": "adult",
+      "version": 1,
+      "file": "assets/packs/adult_dilemmas.json"
+    }
+  ]
+}

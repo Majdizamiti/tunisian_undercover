@@ -1,0 +1,124 @@
+rules_version = '2';
+
+// ===============================================================
+// Assumed Data Model
+// ===============================================================
+//
+// This security rules file assumes the following Firestore structure:
+//
+// Document: word_pack_meta/manifest
+// Fields (required, exact set):
+//   - schemaVersion: int (>= 1, <= 100)
+//   - packs: list (<= 50 entries) of maps containing:
+//       - id: string (1..48 chars, lowercase slug [a-z0-9_-])
+//       - name: string (1..80 chars)
+//       - mode: string ('simple' | 'adult')
+//       - version: int (>= 1, <= 100000)
+//
+// Collection: word_packs/{packId}
+// Document ID: matches pack.id (lowercase slug [a-z0-9_-])
+// Fields (required, exact set):
+//   - id: string (1..48 chars, equals document ID)
+//   - name: string (1..80 chars)
+//   - mode: string ('simple' | 'adult')
+//   - version: int (>= 1, <= 100000)
+//   - entries: list (1..200 items) of maps containing:
+//       - civil: string (1..80 chars)
+//       - undercover: string (1..80 chars)
+//       - civilArabizi: optional string (0..80 chars)
+//       - undercoverArabizi: optional string (0..80 chars)
+//
+// Access Model:
+//   - Default deny on every path.
+//   - Authenticated clients (e.g., anonymous Firebase Auth) have READ-ONLY
+//     access to word_pack_meta/manifest and word_packs/{packId}.
+//   - Writes are restricted strictly to administrators carrying the verified
+//     custom claim `request.auth.token.admin == true`, with full schema and
+//     size validation on both create and update.
+//
+// NOTE: This is a prototype rules file. Review, test against the Firebase
+// Emulator Suite, and validate with `firebase deploy --only firestore:rules --dry-run`
+// before launching to a broad audience.
+// ===============================================================
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ---------------------------------------------------------------
+    // Helper Functions
+    // ---------------------------------------------------------------
+
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    function isAdmin() {
+      return isAuthenticated() && request.auth.token.admin == true;
+    }
+
+    function isValidPackId(id) {
+      return id is string
+        && id.size() >= 1
+        && id.size() <= 48
+        && id.matches('^[a-z0-9][a-z0-9_-]*$');
+    }
+
+    function isValidMode(mode) {
+      return mode == 'simple' || mode == 'adult';
+    }
+
+    function isValidVersion(v) {
+      return v is int && v >= 1 && v <= 100000;
+    }
+
+    function isValidManifest(data) {
+      return data.keys().hasOnly(['schemaVersion', 'packs'])
+        && data.keys().hasAll(['schemaVersion', 'packs'])
+        && data.schemaVersion is int
+        && data.schemaVersion >= 1
+        && data.schemaVersion <= 100
+        && data.packs is list
+        && data.packs.size() >= 1
+        && data.packs.size() <= 50;
+    }
+
+    function isValidPack(data, packId) {
+      return data.keys().hasOnly(['id', 'name', 'mode', 'version', 'entries'])
+        && data.keys().hasAll(['id', 'name', 'mode', 'version', 'entries'])
+        && isValidPackId(data.id)
+        && data.id == packId
+        && data.name is string
+        && data.name.size() >= 1
+        && data.name.size() <= 80
+        && isValidMode(data.mode)
+        && isValidVersion(data.version)
+        && data.entries is list
+        && data.entries.size() >= 1
+        && data.entries.size() <= 200;
+    }
+
+    // ---------------------------------------------------------------
+    // Collections
+    // ---------------------------------------------------------------
+
+    match /word_pack_meta/manifest {
+      allow get: if isAuthenticated();
+      allow list: if false;
+      allow create, update: if isAdmin() && isValidManifest(request.resource.data);
+      allow delete: if false;
+    }
+
+    match /word_packs/{packId} {
+      allow get, list: if isAuthenticated();
+      allow create, update: if isAdmin()
+        && isValidPackId(packId)
+        && isValidPack(request.resource.data, packId);
+      allow delete: if isAdmin();
+    }
+
+    // Default deny everything else
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

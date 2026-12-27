@@ -1,0 +1,29 @@
+{
+  "id": "sports",
+  "name": "الرياضة",
+  "mode": "simple",
+  "version": 1,
+  "entries": [
+    { "civil": "فوتبول", "undercover": "فوتسال", "civilArabizi": "football", "undercoverArabizi": "futsal" },
+    { "civil": "باسكيت", "undercover": "فولي", "civilArabizi": "basket", "undercoverArabizi": "volley" },
+    { "civil": "هاندبول", "undercover": "روغبي", "civilArabizi": "handball", "undercoverArabizi": "rugby" },
+    { "civil": "تنيس", "undercover": "بينغ بونغ", "civilArabizi": "tennis", "undercoverArabizi": "ping pong" },
+    { "civil": "كارت صفراء", "undercover": "كارت حمراء", "civilArabizi": "carte safra", "undercoverArabizi": "carte hamra" },
+    { "civil": "بيلانتي", "undercover": "كورنير", "civilArabizi": "penalty", "undercoverArabizi": "corner" },
+    { "civil": "غول", "undercover": "أوفيسايد", "civilArabizi": "goal", "undercoverArabizi": "offside" },
+    { "civil": "غارديان", "undercover": "أتاكون", "civilArabizi": "gardien", "undercoverArabizi": "attaquant" },
+    { "civil": "كابتن", "undercover": "مدرب", "civilArabizi": "capitaine", "undercoverArabizi": "modarreb" },
+    { "civil": "أربيتر", "undercover": "ڤار", "civilArabizi": "arbitre", "undercoverArabizi": "var" },
+    { "civil": "دربي", "undercover": "فينال", "civilArabizi": "derby", "undercoverArabizi": "finale" },
+    { "civil": "ميدالية", "undercover": "كأس", "civilArabizi": "medaille", "undercoverArabizi": "kas" },
+    { "civil": "ستاد", "undercover": "صال د سبور", "civilArabizi": "stade", "undercoverArabizi": "salle de sport" },
+    { "civil": "جري", "undercover": "ماراطون", "civilArabizi": "jri", "undercoverArabizi": "marathon" },
+    { "civil": "سباحة", "undercover": "غطس", "civilArabizi": "sibaha", "undercoverArabizi": "ghats" },
+    { "civil": "بوكس", "undercover": "كاراتي", "civilArabizi": "boxe", "undercoverArabizi": "karate" },
+    { "civil": "جودو", "undercover": "تايكواندو", "civilArabizi": "judo", "undercoverArabizi": "taekwondo" },
+    { "civil": "بسكليت", "undercover": "سكوتر", "civilArabizi": "basklet", "undercoverArabizi": "scooter" },
+    { "civil": "موتوكروس", "undercover": "فورمولا وان", "civilArabizi": "motocross", "undercoverArabizi": "formula 1" },
+    { "civil": "شطرنج", "undercover": "داما", "civilArabizi": "chatranj", "undercoverArabizi": "dama" },
+    { "civil": "بادل", "undercover": "سكواش", "civilArabizi": "padel", "undercoverArabizi": "squash" }
+  ]
+}

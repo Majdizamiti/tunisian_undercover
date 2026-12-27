@@ -1,0 +1,31 @@
+{
+  "id": "nightlife",
+  "name": "السهريات والخروجات",
+  "mode": "adult",
+  "version": 1,
+  "entries": [
+    { "civil": "لاونج", "undercover": "كافي شانتان", "civilArabizi": "lounge", "undercoverArabizi": "cafe chantant" },
+    { "civil": "ديسكو", "undercover": "كونسار", "civilArabizi": "disco", "undercoverArabizi": "concert" },
+    { "civil": "دي جي", "undercover": "مغني لايف", "civilArabizi": "dj", "undercoverArabizi": "live band" },
+    { "civil": "فيستيفال صيف", "undercover": "سهرة سطح", "civilArabizi": "festival", "undercoverArabizi": "rooftop" },
+    { "civil": "كاراوكي", "undercover": "ستونداب كوميدي", "civilArabizi": "karaoke", "undercoverArabizi": "stand-up" },
+    { "civil": "ڨارد روب", "undercover": "بيي دخلة", "civilArabizi": "vestiaire", "undercoverArabizi": "billet" },
+    { "civil": "سوكيريتي باب", "undercover": "كوموند أونلاين", "civilArabizi": "securite", "undercoverArabizi": "reservation" },
+    { "civil": "طاولة في آي بي", "undercover": "بلاصة عادية", "civilArabizi": "vip", "undercoverArabizi": "standard" },
+    { "civil": "تاكسي ليل", "undercover": "سائق معين", "civilArabizi": "taxi lil", "undercoverArabizi": "chauffeur" },
+    { "civil": "موخيتو بلا كحول", "undercover": "كوكطيل فواكه", "civilArabizi": "mojito sans alcool", "undercoverArabizi": "cocktail" },
+    { "civil": "سهرة ليلية", "undercover": "عشاء رومانسي", "civilArabizi": "sahria", "undercoverArabizi": "acha" },
+    { "civil": "دريس كود", "undercover": "لبسة سبور", "civilArabizi": "dress code", "undercoverArabizi": "casual" },
+    { "civil": "كوستيم", "undercover": "روب سهرة", "civilArabizi": "costume", "undercoverArabizi": "robe soiree" },
+    { "civil": "بوربوار", "undercover": "فاتورة سهرة", "civilArabizi": "pourboire", "undercoverArabizi": "addition" },
+    { "civil": "شلة صحاب", "undercover": "قعدة كوبل", "civilArabizi": "chella shab", "undercoverArabizi": "couple" },
+    { "civil": "بوز ليل", "undercover": "مشيان بكري", "civilArabizi": "sahar", "undercoverArabizi": "rawah bakri" },
+    { "civil": "صالة بولينغ", "undercover": "صالة بييار", "civilArabizi": "bowling", "undercoverArabizi": "billard" },
+    { "civil": "تصوير ستوري", "undercover": "بلا تليفون", "civilArabizi": "story", "undercoverArabizi": "no phone" },
+    { "civil": "فوقة سهرانة", "undercover": "عيا تعب", "civilArabizi": "sahrana", "undercoverArabizi": "3ya" },
+    { "civil": "سيربريس بارتي", "undercover": "عيد ميلاد", "civilArabizi": "surprise party", "undercoverArabizi": "anniversaire" },
+    { "civil": "كلام على برّة", "undercover": "رقصة جماعية", "civilArabizi": "hkeya", "undercoverArabizi": "ra9sa" },
+    { "civil": "قعدة بحر في الليل", "undercover": "كامبينغ", "civilArabizi": "bhar lil", "undercoverArabizi": "camping" },
+    { "civil": "شوارما آخر الليل", "undercover": "كريب ليل", "civilArabizi": "chawarma", "undercoverArabizi": "crepe" }
+  ]
+}

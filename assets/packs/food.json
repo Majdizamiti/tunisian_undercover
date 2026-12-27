@@ -1,0 +1,33 @@
+{
+  "id": "food",
+  "name": "الماكلة",
+  "mode": "simple",
+  "version": 1,
+  "entries": [
+    { "civil": "كسكسي", "undercover": "مقرونة", "civilArabizi": "couscous", "undercoverArabizi": "makrouna" },
+    { "civil": "لبلابي", "undercover": "هرڨمة", "civilArabizi": "lablabi", "undercoverArabizi": "hargma" },
+    { "civil": "بريك", "undercover": "ملسوقه", "civilArabizi": "brik", "undercoverArabizi": "malsouka" },
+    { "civil": "عجة", "undercover": "شكشوكة", "civilArabizi": "ojja", "undercoverArabizi": "chakchouka" },
+    { "civil": "ملاوي", "undercover": "شباتي", "civilArabizi": "mlaoui", "undercoverArabizi": "chapati" },
+    { "civil": "مقروض", "undercover": "بقلاوة", "civilArabizi": "makroudh", "undercoverArabizi": "baklawa" },
+    { "civil": "فريكاسي", "undercover": "بمبالوني", "civilArabizi": "fricasse", "undercoverArabizi": "bambalouni" },
+    { "civil": "سلطة مشوية", "undercover": "تسطيرة", "civilArabizi": "slata mechouia", "undercoverArabizi": "tastira" },
+    { "civil": "مرقة جلبانة", "undercover": "ملوخية", "civilArabizi": "mar9a jelbena", "undercoverArabizi": "mloukhia" },
+    { "civil": "كسكروت", "undercover": "مقلوب", "civilArabizi": "kaskrout", "undercoverArabizi": "makloub" },
+    { "civil": "شربة فريك", "undercover": "برغل", "civilArabizi": "chorba frik", "undercoverArabizi": "borghol" },
+    { "civil": "دڨلة", "undercover": "تين", "civilArabizi": "degla", "undercoverArabizi": "karmous" },
+    { "civil": "زڨوڨو", "undercover": "بوزة", "civilArabizi": "zgougou", "undercoverArabizi": "bouza" },
+    { "civil": "هريسة", "undercover": "طماطم", "civilArabizi": "harissa", "undercoverArabizi": "tmatem" },
+    { "civil": "تاي", "undercover": "قهوة", "civilArabizi": "tay", "undercoverArabizi": "9ahwa" },
+    { "civil": "سيتروناد", "undercover": "شربات", "civilArabizi": "citronnade", "undercoverArabizi": "charbet" },
+    { "civil": "لبن", "undercover": "رايب", "civilArabizi": "lben", "undercoverArabizi": "rayeb" },
+    { "civil": "طاجين", "undercover": "كمونية", "civilArabizi": "tajine", "undercoverArabizi": "kamounia" },
+    { "civil": "نواصر", "undercover": "رشتة", "civilArabizi": "nwaser", "undercoverArabizi": "rechta" },
+    { "civil": "مشوي", "undercover": "قلاية", "civilArabizi": "mechwi", "undercoverArabizi": "glaya" },
+    { "civil": "حوت", "undercover": "كلامار", "civilArabizi": "hout", "undercoverArabizi": "calamar" },
+    { "civil": "خبز طابونة", "undercover": "باڨيت", "civilArabizi": "khobz tabouna", "undercoverArabizi": "baguette" },
+    { "civil": "زيت زيتونة", "undercover": "سمن", "civilArabizi": "zit zitouna", "undercoverArabizi": "smen" },
+    { "civil": "فرماج", "undercover": "زبدة", "civilArabizi": "fromage", "undercoverArabizi": "zebda" },
+    { "civil": "دلاع", "undercover": "بطيخ", "civilArabizi": "dellaa", "undercoverArabizi": "battikh" }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "adult_dilemmas",
+  "name": "مواقف الكبار",
+  "mode": "adult",
+  "version": 1,
+  "entries": [
+    { "civil": "كريدي بنك", "undercover": "سلف من صاحب", "civilArabizi": "credit", "undercoverArabizi": "salaf" },
+    { "civil": "كراء دار", "undercover": "شراء شقة", "civilArabizi": "kra", "undercoverArabizi": "chira" },
+    { "civil": "فاتورة ضو", "undercover": "فاتورة ماء", "civilArabizi": "fatouret dhaw", "undercoverArabizi": "fatouret ma" },
+    { "civil": "استقالة", "undercover": "طرد", "civilArabizi": "demission", "undercoverArabizi": "tard" },
+    { "civil": "ترقية", "undercover": "زيادة شهرية", "civilArabizi": "promotion", "undercoverArabizi": "ziyada" },
+    { "civil": "غربة", "undercover": "هجرة", "civilArabizi": "ghorba", "undercoverArabizi": "hijra" },
+    { "civil": "ميزانية", "undercover": "ادخار", "civilArabizi": "budget", "undercoverArabizi": "epargne" },
+    { "civil": "مشروع خاص", "undercover": "خدمة قارة", "civilArabizi": "projet", "undercoverArabizi": "khedma 9arra" },
+    { "civil": "باسبور منتهي", "undercover": "فيزا مرفوضة", "civilArabizi": "passeport", "undercoverArabizi": "visa" },
+    { "civil": "ضرائب", "undercover": "غرامة مرور", "civilArabizi": "dharaeb", "undercoverArabizi": "khtiya" },
+    { "civil": "تأمين سيارة", "undercover": "زيت وميكانيك", "civilArabizi": "assurance", "undercoverArabizi": "vidange" },
+    { "civil": "سلفة زواج", "undercover": "جمعية دار", "civilArabizi": "salfet zwaj", "undercoverArabizi": "jam3iya" },
+    { "civil": "بيروقراطية", "undercover": "صف طويل", "civilArabizi": "bureaucratie", "undercoverArabizi": "saff" },
+    { "civil": "تقاعد", "undercover": "عطلة طويلة", "civilArabizi": "retraite", "undercoverArabizi": "otla" },
+    { "civil": "صيانة دار", "undercover": "دهن وتبديل", "civilArabizi": "siyana", "undercoverArabizi": "dahn" },
+    { "civil": "فريلانس", "undercover": "دوام كامل", "civilArabizi": "freelance", "undercoverArabizi": "temps plein" },
+    { "civil": "عمل عن بعد", "undercover": "بيرو يومي", "civilArabizi": "teletravail", "undercoverArabizi": "presentiel" },
+    { "civil": "ستريس خدمة", "undercover": "إرهاق نفسي", "civilArabizi": "stress", "undercoverArabizi": "burnout" },
+    { "civil": "قرار عائلي", "undercover": "خلاف إرث", "civilArabizi": "9arar 3aili", "undercoverArabizi": "irth" },
+    { "civil": "استثمار", "undercover": "مخاطرة مالية", "civilArabizi": "investissement", "undercoverArabizi": "risque" },
+    { "civil": "أول مولود", "undercover": "مسؤولية كبيرة", "civilArabizi": "awwel mawloud", "undercoverArabizi": "masouliya" },
+    { "civil": "مؤجر صعيب", "undercover": "جار مزعج", "civilArabizi": "mouajjer", "undercoverArabizi": "jar" },
+    { "civil": "توقيع عقد", "undercover": "شهادة عدل إشهاد", "civilArabizi": "taw9i3 3a9d", "undercoverArabizi": "3adl ichhad" }
+  ]
+}

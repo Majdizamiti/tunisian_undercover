@@ -1,0 +1,32 @@
+{
+  "id": "relationships",
+  "name": "العلاقات والارتباط",
+  "mode": "adult",
+  "version": 1,
+  "entries": [
+    { "civil": "خطوبة", "undercover": "عرس", "civilArabizi": "khotba", "undercoverArabizi": "3ers" },
+    { "civil": "موعد أول", "undercover": "ذكرى زواج", "civilArabizi": "first date", "undercoverArabizi": "anniversaire" },
+    { "civil": "غيرة", "undercover": "شك", "civilArabizi": "ghira", "undercoverArabizi": "chakk" },
+    { "civil": "صداقة", "undercover": "حب", "civilArabizi": "sada9a", "undercoverArabizi": "hobb" },
+    { "civil": "صراحة", "undercover": "مجاملة", "civilArabizi": "saraha", "undercoverArabizi": "mojamla" },
+    { "civil": "فراق", "undercover": "خصام مؤقت", "civilArabizi": "fra9", "undercoverArabizi": "khsam" },
+    { "civil": "اعتذار", "undercover": "مصالحة", "civilArabizi": "i3tidhar", "undercoverArabizi": "msalha" },
+    { "civil": "حماة", "undercover": "صهرة", "civilArabizi": "hmat", "undercoverArabizi": "sahra" },
+    { "civil": "كادو", "undercover": "مفاجأة", "civilArabizi": "cadeau", "undercoverArabizi": "mofajaa" },
+    { "civil": "وردة", "undercover": "رسالة مكتوبة", "civilArabizi": "warda", "undercoverArabizi": "risala" },
+    { "civil": "بلوكاج", "undercover": "إلغاء متابعة", "civilArabizi": "blocage", "undercoverArabizi": "unfollow" },
+    { "civil": "ثقة", "undercover": "احترام", "civilArabizi": "thi9a", "undercoverArabizi": "ihtiram" },
+    { "civil": "مسافة", "undercover": "برود", "civilArabizi": "masafa", "undercoverArabizi": "broud" },
+    { "civil": "إعجاب", "undercover": "تعلق", "civilArabizi": "i3jab", "undercoverArabizi": "ta3allo9" },
+    { "civil": "قرابة عائلية", "undercover": "تعارف جديد", "civilArabizi": "9raba", "undercoverArabizi": "ta3arof" },
+    { "civil": "خاتم", "undercover": "سلسلة", "civilArabizi": "khatem", "undercoverArabizi": "selsla" },
+    { "civil": "صبر", "undercover": "تفاهم", "civilArabizi": "sabr", "undercoverArabizi": "tafahom" },
+    { "civil": "مقلب", "undercover": "سخرية خفيفة", "civilArabizi": "ma9lab", "undercoverArabizi": "sokhriya" },
+    { "civil": "إكس", "undercover": "خطيب سابق", "civilArabizi": "ex", "undercoverArabizi": "khatib sabe9" },
+    { "civil": "شلة العروس", "undercover": "شلة العريس", "civilArabizi": "shab la3rousa", "undercoverArabizi": "shab la3ris" },
+    { "civil": "سلفة", "undercover": "قريب بعيد", "civilArabizi": "selfa", "undercoverArabizi": "9rib b3id" },
+    { "civil": "فرح كبير", "undercover": "عقد قران بسيط", "civilArabizi": "farah kbir", "undercoverArabizi": "sada9" },
+    { "civil": "تطبيق تعارف", "undercover": "وساطة عائلة", "civilArabizi": "app ta3arof", "undercoverArabizi": "wasata" },
+    { "civil": "حوار هادئ", "undercover": "عتاب", "civilArabizi": "hiwar", "undercoverArabizi": "3itab" }
+  ]
+}

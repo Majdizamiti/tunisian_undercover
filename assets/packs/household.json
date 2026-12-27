@@ -1,0 +1,31 @@
+{
+  "id": "household",
+  "name": "حوايج الدار",
+  "mode": "simple",
+  "version": 1,
+  "entries": [
+    { "civil": "زربية", "undercover": "كليم", "civilArabizi": "zarbiya", "undercoverArabizi": "klim" },
+    { "civil": "فرش", "undercover": "مطرح", "civilArabizi": "farch", "undercoverArabizi": "matrah" },
+    { "civil": "مخدة", "undercover": "غطاء", "civilArabizi": "mkhadda", "undercoverArabizi": "ghatta" },
+    { "civil": "مكينة صابون", "undercover": "نشافة", "civilArabizi": "makina saboun", "undercoverArabizi": "nachafa" },
+    { "civil": "فريجيدار", "undercover": "كونجيلاتور", "civilArabizi": "frigidaire", "undercoverArabizi": "congelateur" },
+    { "civil": "تلفزة", "undercover": "راديو", "civilArabizi": "talvza", "undercoverArabizi": "radio" },
+    { "civil": "كليماتيزور", "undercover": "مروحة", "civilArabizi": "climatiseur", "undercoverArabizi": "marwaha" },
+    { "civil": "ڨاز", "undercover": "ميكروأوند", "civilArabizi": "gaz", "undercoverArabizi": "micro-onde" },
+    { "civil": "براد", "undercover": "دلة", "civilArabizi": "berrad", "undercoverArabizi": "della" },
+    { "civil": "مقلاة", "undercover": "طنجرة", "civilArabizi": "me9la", "undercoverArabizi": "tanjra" },
+    { "civil": "مغرفة", "undercover": "فرشيطة", "civilArabizi": "mgharfa", "undercoverArabizi": "farchita" },
+    { "civil": "سكين", "undercover": "مقص", "civilArabizi": "sekkin", "undercoverArabizi": "m9ass" },
+    { "civil": "صحن", "undercover": "زلافة", "civilArabizi": "sahan", "undercoverArabizi": "zlafa" },
+    { "civil": "كاس", "undercover": "فنجان", "civilArabizi": "kes", "undercoverArabizi": "fenjen" },
+    { "civil": "كرسي", "undercover": "فوتاي", "civilArabizi": "korsi", "undercoverArabizi": "fauteuil" },
+    { "civil": "طاولة", "undercover": "مكتب", "civilArabizi": "tawla", "undercoverArabizi": "maktab" },
+    { "civil": "مراية", "undercover": "شباك", "civilArabizi": "mraya", "undercoverArabizi": "chebbek" },
+    { "civil": "باب", "undercover": "سطل", "civilArabizi": "bab", "undercoverArabizi": "stal" },
+    { "civil": "مفتاح", "undercover": "قفل", "civilArabizi": "meftah", "undercoverArabizi": "9fel" },
+    { "civil": "مكنسة", "undercover": "نشافة ارض", "civilArabizi": "moknsa", "undercoverArabizi": "serpilliere" },
+    { "civil": "شمعة", "undercover": "أمبولة", "civilArabizi": "cham3a", "undercoverArabizi": "ampoula" },
+    { "civil": "فوطة", "undercover": "منديلة", "civilArabizi": "fouta", "undercoverArabizi": "mendila" },
+    { "civil": "دوش", "undercover": "حمام", "civilArabizi": "douche", "undercoverArabizi": "hammam" }
+  ]
+}

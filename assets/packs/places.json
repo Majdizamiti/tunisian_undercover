@@ -1,0 +1,31 @@
+{
+  "id": "places",
+  "name": "البلايص",
+  "mode": "simple",
+  "version": 1,
+  "entries": [
+    { "civil": "المدينة العربي", "undercover": "السوق", "civilArabizi": "medina arbi", "undercoverArabizi": "souk" },
+    { "civil": "سيدي بوسعيد", "undercover": "المرسى", "civilArabizi": "Sidi Bou Said", "undercoverArabizi": "El Marsa" },
+    { "civil": "الحمامات", "undercover": "نابل", "civilArabizi": "Hammamet", "undercoverArabizi": "Nabeul" },
+    { "civil": "سوسة", "undercover": "المنستير", "civilArabizi": "Sousse", "undercoverArabizi": "Monastir" },
+    { "civil": "جربة", "undercover": "قرقنة", "civilArabizi": "Djerba", "undercoverArabizi": "Kerkennah" },
+    { "civil": "توزر", "undercover": "دوز", "civilArabizi": "Tozeur", "undercoverArabizi": "Douz" },
+    { "civil": "القيروان", "undercover": "الجم", "civilArabizi": "Kairouan", "undercoverArabizi": "El Jem" },
+    { "civil": "عين دراهم", "undercover": "طبرقة", "civilArabizi": "Ain Draham", "undercoverArabizi": "Tabarka" },
+    { "civil": "شط", "undercover": "بيسين", "civilArabizi": "chatt", "undercoverArabizi": "piscine" },
+    { "civil": "مطار", "undercover": "مرسى بواخر", "civilArabizi": "matar", "undercoverArabizi": "port" },
+    { "civil": "محطة تران", "undercover": "محطة لواجات", "civilArabizi": "mahatet train", "undercoverArabizi": "mahatet louaget" },
+    { "civil": "سبيطار", "undercover": "كلينيك", "civilArabizi": "sbitar", "undercoverArabizi": "clinique" },
+    { "civil": "فارماسي", "undercover": "عطّار", "civilArabizi": "pharmacie", "undercoverArabizi": "attar" },
+    { "civil": "عطار حومة", "undercover": "ماغازة", "civilArabizi": "attar houma", "undercoverArabizi": "magaza" },
+    { "civil": "مخبزة", "undercover": "باتيسري", "civilArabizi": "makhbza", "undercoverArabizi": "patisserie" },
+    { "civil": "مكتبة", "undercover": "كشك", "civilArabizi": "maktba", "undercoverArabizi": "kiosk" },
+    { "civil": "مسرح", "undercover": "سينما", "civilArabizi": "masrah", "undercoverArabizi": "cinema" },
+    { "civil": "جامع", "undercover": "زاوية", "civilArabizi": "jema3", "undercoverArabizi": "zawya" },
+    { "civil": "فندق", "undercover": "دار ضيافة", "civilArabizi": "otil", "undercoverArabizi": "dar dhiafa" },
+    { "civil": "متحف", "undercover": "قصر", "civilArabizi": "mathaf", "undercoverArabizi": "9sar" },
+    { "civil": "كافيتيريا", "undercover": "ريسطورون", "civilArabizi": "cafeteria", "undercoverArabizi": "restaurant" },
+    { "civil": "بارك", "undercover": "غابة", "civilArabizi": "park", "undercoverArabizi": "ghaba" },
+    { "civil": "بنكة", "undercover": "بوسطه", "civilArabizi": "banka", "undercoverArabizi": "bosta" }
+  ]
+}

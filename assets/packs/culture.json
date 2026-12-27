@@ -1,0 +1,30 @@
+{
+  "id": "culture",
+  "name": "الثقافة والتراث",
+  "mode": "simple",
+  "version": 1,
+  "entries": [
+    { "civil": "شاشية", "undercover": "برنوس", "civilArabizi": "chechia", "undercoverArabizi": "barnous" },
+    { "civil": "جبة", "undercover": "سفساري", "civilArabizi": "jebba", "undercoverArabizi": "sefsari" },
+    { "civil": "بلغة", "undercover": "قندورة", "civilArabizi": "balgha", "undercoverArabizi": "gandoura" },
+    { "civil": "مالوف", "undercover": "مزود", "civilArabizi": "malouf", "undercoverArabizi": "mezoued" },
+    { "civil": "عود", "undercover": "دربوكة", "civilArabizi": "oud", "undercoverArabizi": "darbouka" },
+    { "civil": "رمضان", "undercover": "العيد الصغير", "civilArabizi": "ramadhan", "undercoverArabizi": "aid sghir" },
+    { "civil": "العيد الكبير", "undercover": "المولد", "civilArabizi": "aid kbir", "undercoverArabizi": "mouled" },
+    { "civil": "فانوس", "undercover": "مدفع الإفطار", "civilArabizi": "fanous", "undercoverArabizi": "madfa3" },
+    { "civil": "مسحراتي", "undercover": "السحور", "civilArabizi": "msaharati", "undercoverArabizi": "shour" },
+    { "civil": "مهرجان قرطاج", "undercover": "أيام قرطاج السينمائية", "civilArabizi": "carthage", "undercoverArabizi": "jcc" },
+    { "civil": "سيدي محرز", "undercover": "باب البحر", "civilArabizi": "sidi mahrez", "undercoverArabizi": "bab bhar" },
+    { "civil": "خمسة", "undercover": "مشموم", "civilArabizi": "khamsa", "undercoverArabizi": "machmoum" },
+    { "civil": "بخور", "undercover": "زهر", "civilArabizi": "bkhour", "undercoverArabizi": "zhar" },
+    { "civil": "حناء", "undercover": "كحل", "civilArabizi": "henna", "undercoverArabizi": "kohl" },
+    { "civil": "خرجة عروسة", "undercover": "وطية", "civilArabizi": "kharjet arousa", "undercoverArabizi": "outia" },
+    { "civil": "زغروتة", "undercover": "تصفيق", "civilArabizi": "zaghrouta", "undercoverArabizi": "tasfi9" },
+    { "civil": "حكاية شعبية", "undercover": "مثل تونسي", "civilArabizi": "hkaya", "undercoverArabizi": "mthal" },
+    { "civil": "رامي", "undercover": "شكوبة", "civilArabizi": "rami", "undercoverArabizi": "chkobba" },
+    { "civil": "طاولة زهر", "undercover": "دومينو", "civilArabizi": "tawla", "undercoverArabizi": "domino" },
+    { "civil": "خريطة", "undercover": "دينار", "civilArabizi": "kharta", "undercoverArabizi": "dinar" },
+    { "civil": "مسلسل رمضاني", "undercover": "سيت كوم", "civilArabizi": "mousalsel", "undercoverArabizi": "sitcom" },
+    { "civil": "قبة", "undercover": "منارة", "civilArabizi": "9obba", "undercoverArabizi": "mnara" }
+  ]
+}

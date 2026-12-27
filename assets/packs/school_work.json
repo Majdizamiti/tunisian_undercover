@@ -1,0 +1,30 @@
+{
+  "id": "school_work",
+  "name": "القراية والخدمة",
+  "mode": "simple",
+  "version": 1,
+  "entries": [
+    { "civil": "باك", "undercover": "كونكور", "civilArabizi": "bac", "undercoverArabizi": "concours" },
+    { "civil": "مكتب ابتدائي", "undercover": "كولاج", "civilArabizi": "ibtidai", "undercoverArabizi": "college" },
+    { "civil": "ليسي", "undercover": "فاك", "civilArabizi": "lycee", "undercoverArabizi": "fac" },
+    { "civil": "كراس", "undercover": "كتاب", "civilArabizi": "korras", "undercoverArabizi": "kteb" },
+    { "civil": "ستيلو", "undercover": "قلم رصاص", "civilArabizi": "stylo", "undercoverArabizi": "9lam rsas" },
+    { "civil": "كارطابل", "undercover": "تروس", "civilArabizi": "cartable", "undercoverArabizi": "trousse" },
+    { "civil": "سبورة", "undercover": "داتاشو", "civilArabizi": "sabboura", "undercoverArabizi": "datashow" },
+    { "civil": "دفوار", "undercover": "سانتاز", "civilArabizi": "devoir", "undercoverArabizi": "synthese" },
+    { "civil": "موعد ريكري", "undercover": "ساعة فراغ", "civilArabizi": "recre", "undercoverArabizi": "sa3et faragh" },
+    { "civil": "بولتّان", "undercover": "ديبلوم", "civilArabizi": "bulletin", "undercoverArabizi": "diplome" },
+    { "civil": "إيتيد", "undercover": "مكتبة عامة", "civilArabizi": "etude", "undercoverArabizi": "maktba 3amma" },
+    { "civil": "ستاج", "undercover": "كونترا خدمة", "civilArabizi": "stage", "undercoverArabizi": "contrat" },
+    { "civil": "بي سي", "undercover": "تابلات", "civilArabizi": "pc", "undercoverArabizi": "tablette" },
+    { "civil": "إيميل", "undercover": "فاكس", "civilArabizi": "email", "undercoverArabizi": "fax" },
+    { "civil": "بريزونتاسيون", "undercover": "رابور", "civilArabizi": "presentation", "undercoverArabizi": "rapport" },
+    { "civil": "ميتينغ", "undercover": "أونترتيان", "civilArabizi": "meeting", "undercoverArabizi": "entretien" },
+    { "civil": "بوز قهوة", "undercover": "كونجي", "civilArabizi": "pause 9ahwa", "undercoverArabizi": "conge" },
+    { "civil": "شهريّة", "undercover": "بريم", "civilArabizi": "chahria", "undercoverArabizi": "prime" },
+    { "civil": "بادج", "undercover": "بوانتوز", "civilArabizi": "badge", "undercoverArabizi": "pointeuse" },
+    { "civil": "سيرتوبيكا", "undercover": "بروسيفيربال", "civilArabizi": "certificat", "undercoverArabizi": "pv" },
+    { "civil": "سي في", "undercover": "ليتر موتيڤاسيون", "civilArabizi": "cv", "undercoverArabizi": "lettre motivation" },
+    { "civil": "كالكيلاتريس", "undercover": "مسطرة", "civilArabizi": "calculatrice", "undercoverArabizi": "mastra" }
+  ]
+}

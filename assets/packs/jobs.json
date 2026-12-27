@@ -1,0 +1,30 @@
+{
+  "id": "jobs",
+  "name": "الخدمات والمهن",
+  "mode": "simple",
+  "version": 1,
+  "entries": [
+    { "civil": "طبيب", "undercover": "فرملي", "civilArabizi": "tbib", "undercoverArabizi": "fermli" },
+    { "civil": "دونتيست", "undercover": "فارماسيان", "civilArabizi": "dentiste", "undercoverArabizi": "pharmacien" },
+    { "civil": "محامي", "undercover": "قاضي", "civilArabizi": "mouhami", "undercoverArabizi": "9adhi" },
+    { "civil": "معلم", "undercover": "أستاذ", "civilArabizi": "m3allem", "undercoverArabizi": "ostedh" },
+    { "civil": "إنجينيور", "undercover": "أرشيتاكت", "civilArabizi": "ingenieur", "undercoverArabizi": "architecte" },
+    { "civil": "بناي", "undercover": "دهان", "civilArabizi": "benney", "undercoverArabizi": "dahhen" },
+    { "civil": "تريسيان", "undercover": "بلومبيي", "civilArabizi": "tricyan", "undercoverArabizi": "plombier" },
+    { "civil": "ميكانيسيان", "undercover": "طوليي", "civilArabizi": "mecanicien", "undercoverArabizi": "tolier" },
+    { "civil": "نجار", "undercover": "حداد", "civilArabizi": "najjar", "undercoverArabizi": "hadded" },
+    { "civil": "خياط", "undercover": "اسكافي", "civilArabizi": "khayyat", "undercoverArabizi": "iskafi" },
+    { "civil": "حجام", "undercover": "كوافورة", "civilArabizi": "hajjem", "undercoverArabizi": "coiffeura" },
+    { "civil": "شيفور تاكسي", "undercover": "شيفور لواج", "civilArabizi": "chaffeur taxi", "undercoverArabizi": "chaffeur louage" },
+    { "civil": "خباز", "undercover": "باتيسيي", "civilArabizi": "khabbaz", "undercoverArabizi": "patissier" },
+    { "civil": "جزار", "undercover": "حوات", "civilArabizi": "jazzar", "undercoverArabizi": "hawwet" },
+    { "civil": "خضار", "undercover": "فلاح", "civilArabizi": "khaddar", "undercoverArabizi": "fellah" },
+    { "civil": "صحافي", "undercover": "مصور", "civilArabizi": "sahafi", "undercoverArabizi": "msawer" },
+    { "civil": "مغني", "undercover": "ممثل", "civilArabizi": "mghanni", "undercoverArabizi": "mumathel" },
+    { "civil": "بومبيي", "undercover": "حاكم", "civilArabizi": "pompier", "undercoverArabizi": "hakem" },
+    { "civil": "طيار", "undercover": "قبطان باخرة", "civilArabizi": "tayyar", "undercoverArabizi": "9obtan" },
+    { "civil": "شيف كوزينيي", "undercover": "سرفور", "civilArabizi": "chef cuisinier", "undercoverArabizi": "serveur" },
+    { "civil": "ديفلوبور", "undercover": "ديزاينر", "civilArabizi": "developpeur", "undercoverArabizi": "designer" },
+    { "civil": "محاسب", "undercover": "بانكيي", "civilArabizi": "mouhaseb", "undercoverArabizi": "banquier" }
+  ]
+}

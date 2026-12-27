@@ -1,0 +1,30 @@
+{
+  "id": "animals_nature",
+  "name": "الحيوانات والطبيعة",
+  "mode": "simple",
+  "version": 1,
+  "entries": [
+    { "civil": "قطوس", "undercover": "كلب", "civilArabizi": "9attous", "undercoverArabizi": "kalb" },
+    { "civil": "علوش", "undercover": "معزة", "civilArabizi": "allouch", "undercoverArabizi": "maaza" },
+    { "civil": "بقرة", "undercover": "ثور", "civilArabizi": "ba9ra", "undercoverArabizi": "thawr" },
+    { "civil": "جمل", "undercover": "حصان", "civilArabizi": "jmal", "undercoverArabizi": "hsan" },
+    { "civil": "أرنب", "undercover": "فأر", "civilArabizi": "arneb", "undercoverArabizi": "far" },
+    { "civil": "فكرون", "undercover": "حلزون", "civilArabizi": "fakroun", "undercoverArabizi": "halazoun" },
+    { "civil": "دجاجة", "undercover": "سردوك", "civilArabizi": "djaja", "undercoverArabizi": "sardouk" },
+    { "civil": "حمامة", "undercover": "عصفور", "civilArabizi": "hmama", "undercoverArabizi": "3asfour" },
+    { "civil": "نسر", "undercover": "صقر", "civilArabizi": "nasr", "undercoverArabizi": "sa9r" },
+    { "civil": "ذيب", "undercover": "ثعلب", "civilArabizi": "dhib", "undercoverArabizi": "thaaleb" },
+    { "civil": "نحلة", "undercover": "ناموسة", "civilArabizi": "nahla", "undercoverArabizi": "namousa" },
+    { "civil": "نملة", "undercover": "فراشة", "civilArabizi": "namla", "undercoverArabizi": "faracha" },
+    { "civil": "سردينة", "undercover": "دنيس", "civilArabizi": "sardina", "undercoverArabizi": "dorade" },
+    { "civil": "زيتونة", "undercover": "نخلة", "civilArabizi": "zitouna", "undercoverArabizi": "nakhla" },
+    { "civil": "ياسمين", "undercover": "فل", "civilArabizi": "yasmin", "undercoverArabizi": "fel" },
+    { "civil": "هندي", "undercover": "رمان", "civilArabizi": "hendi", "undercoverArabizi": "romman" },
+    { "civil": "قمر", "undercover": "شمس", "civilArabizi": "9mar", "undercoverArabizi": "chams" },
+    { "civil": "بحر", "undercover": "واد", "civilArabizi": "bhar", "undercoverArabizi": "wed" },
+    { "civil": "صحراء", "undercover": "جبل", "civilArabizi": "sahra", "undercoverArabizi": "jbal" },
+    { "civil": "مطر", "undercover": "ثلج", "civilArabizi": "mtar", "undercoverArabizi": "thalj" },
+    { "civil": "سحابة", "undercover": "ريح", "civilArabizi": "shaba", "undercoverArabizi": "rih" },
+    { "civil": "رعد", "undercover": "برق", "civilArabizi": "ra3d", "undercoverArabizi": "bar9" }
+  ]
+}
